@@ -1,12 +1,12 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-20 12:00 (Bogotá) · 16 señales selladas antes del pitazo · 11 reveladas
+Actualizado: 2026-12-20 12:33 (Bogotá) · 16 señales selladas antes del pitazo · 12 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
 | Pista | Reveladas | CLV medio | CLV mediana | Le ganan al cierre | Rendimiento a stake del sistema | Rendimiento a stake fijo | Rendimiento a ¼ Kelly |
 |---|---|---|---|---|---|---|---|
-| Casas colombianas (señal del método) | 5 | +2.23% | +3.52% | 4/5 | -15.3% (5) | +9.6% (5) | — |
+| Casas colombianas (señal del método) | 6 | +2.02% | +2.80% | 5/6 | -22.6% (6) | -8.7% (6) | — |
 | Pinnacle papel · consenso (modelo + analistas + IA) | 6 | -2.10% | -4.48% | 1/6 | -40.6% (6) | -40.6% (6) | — |
 
 CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin comisión). Es la medida estándar de si una apuesta tenía valor; el resultado de un partido es mucho más ruidoso.
@@ -15,6 +15,7 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado |
 |---|---|---|---|---|---|---|---|---|---|
+| 21 | 2026-12-20 09:28 (Bogotá) | FRIBURGO vs STUTTGART | 2 | 3.5 | Rushbet / BetPlay / Stake | 0.122% | 3.466 | +0.97% | perdida |
 | 14 | 2026-12-18 11:38 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 1 | 2.18 | Rushbet / BetPlay | 0.102% | 2.472 | -11.80% | ganada |
 | 6 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.3215 | Pinnacle | 1% | 1.333 | -0.87% | ganada |
 | 2 | 2026-12-14 02:00 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 2 | 3.78 | Betsson | 0.141% | 3.354 | +12.71% | perdida |
