@@ -1,13 +1,13 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-20 12:33 (Bogotá) · 16 señales selladas antes del pitazo · 12 reveladas
+Actualizado: 2026-12-20 14:34 (Bogotá) · 16 señales selladas antes del pitazo · 14 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
 | Pista | Reveladas | CLV medio | CLV mediana | Le ganan al cierre | Rendimiento a stake del sistema | Rendimiento a stake fijo | Rendimiento a ¼ Kelly |
 |---|---|---|---|---|---|---|---|
-| Casas colombianas (señal del método) | 6 | +2.02% | +2.80% | 5/6 | -22.6% (6) | -8.7% (6) | — |
-| Pinnacle papel · consenso (modelo + analistas + IA) | 6 | -2.10% | -4.48% | 1/6 | -40.6% (6) | -40.6% (6) | — |
+| Casas colombianas (señal del método) | 7 | +2.24% | +3.52% | 6/7 | -5.3% (7) | +4.1% (7) | — |
+| Pinnacle papel · consenso (modelo + analistas + IA) | 7 | -1.93% | -4.33% | 1/7 | -49.1% (7) | -49.1% (7) | — |
 
 CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin comisión). Es la medida estándar de si una apuesta tenía valor; el resultado de un partido es mucho más ruidoso.
 
@@ -15,6 +15,8 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado |
 |---|---|---|---|---|---|---|---|---|---|
+| 22 | 2026-12-20 10:56 (Bogotá) | UNION BERLIN vs HOFFENHEIM | 2 | 1.81 | Rushbet / BetPlay | 0.284% | 1.748 | +3.56% | ganada |
+| 10 | 2026-12-14 22:50 (Bogotá) | ARSENAL vs MANCHESTER UNITED | X | 5.71 | Pinnacle | 1% | 5.763 | -0.91% | perdida |
 | 21 | 2026-12-20 09:28 (Bogotá) | FRIBURGO vs STUTTGART | 2 | 3.5 | Rushbet / BetPlay / Stake | 0.122% | 3.466 | +0.97% | perdida |
 | 14 | 2026-12-18 11:38 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 1 | 2.18 | Rushbet / BetPlay | 0.102% | 2.472 | -11.80% | ganada |
 | 6 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.3215 | Pinnacle | 1% | 1.333 | -0.87% | ganada |
