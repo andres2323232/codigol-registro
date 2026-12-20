@@ -1,13 +1,13 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-20 11:28 (Bogotá) · 16 señales selladas antes del pitazo · 7 reveladas
+Actualizado: 2026-12-20 12:00 (Bogotá) · 16 señales selladas antes del pitazo · 11 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
 | Pista | Reveladas | CLV medio | CLV mediana | Le ganan al cierre | Rendimiento a stake del sistema | Rendimiento a stake fijo | Rendimiento a ¼ Kelly |
 |---|---|---|---|---|---|---|---|
-| Casas colombianas (señal del método) | 2 | +3.35% | +3.35% | 2/2 | -41.3% (2) | -4.0% (2) | — |
-| Pinnacle papel · consenso (modelo + analistas + IA) | 5 | -2.35% | -4.63% | 1/5 | -55.2% (5) | -55.2% (5) | — |
+| Casas colombianas (señal del método) | 5 | +2.23% | +3.52% | 4/5 | -15.3% (5) | +9.6% (5) | — |
+| Pinnacle papel · consenso (modelo + analistas + IA) | 6 | -2.10% | -4.48% | 1/6 | -40.6% (6) | -40.6% (6) | — |
 
 CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin comisión). Es la medida estándar de si una apuesta tenía valor; el resultado de un partido es mucho más ruidoso.
 
@@ -15,6 +15,10 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado |
 |---|---|---|---|---|---|---|---|---|---|
+| 14 | 2026-12-18 11:38 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 1 | 2.18 | Rushbet / BetPlay | 0.102% | 2.472 | -11.80% | ganada |
+| 6 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.3215 | Pinnacle | 1% | 1.333 | -0.87% | ganada |
+| 2 | 2026-12-14 02:00 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 2 | 3.78 | Betsson | 0.141% | 3.354 | +12.71% | perdida |
+| 1 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.38 | Betano | 0.323% | 1.333 | +3.52% | ganada |
 | 11 | 2026-12-16 18:35 (Bogotá) | LIVERPOOL vs TOTTENHAM | 1 | 1.92 | Rushbet / BetPlay | 0.222% | 1.881 | +2.09% | ganada |
 | 7 | 2026-12-14 02:00 (Bogotá) | LEIPZIG vs DORTMUND | 1 | 2.24 | Pinnacle | 1% | 1.908 | +17.40% | ganada |
 | 4 | 2026-12-14 02:00 (Bogotá) | MANCHESTER CITY vs HULL CITY | X | 7.88 | Pinnacle | 1% | 8.236 | -4.33% | perdida |
