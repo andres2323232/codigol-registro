@@ -1,6 +1,6 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-20 14:34 (Bogotá) · 16 señales selladas antes del pitazo · 14 reveladas
+Actualizado: 2026-12-22 22:01 (Bogotá) · 16 señales selladas antes del pitazo · 14 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
@@ -13,19 +13,19 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 ## Últimas reveladas
 
-| # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado |
-|---|---|---|---|---|---|---|---|---|---|
-| 22 | 2026-12-20 10:56 (Bogotá) | UNION BERLIN vs HOFFENHEIM | 2 | 1.81 | Rushbet / BetPlay | 0.284% | 1.748 | +3.56% | ganada |
-| 10 | 2026-12-14 22:50 (Bogotá) | ARSENAL vs MANCHESTER UNITED | X | 5.71 | Pinnacle | 1% | 5.763 | -0.91% | perdida |
-| 21 | 2026-12-20 09:28 (Bogotá) | FRIBURGO vs STUTTGART | 2 | 3.5 | Rushbet / BetPlay / Stake | 0.122% | 3.466 | +0.97% | perdida |
-| 14 | 2026-12-18 11:38 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 1 | 2.18 | Rushbet / BetPlay | 0.102% | 2.472 | -11.80% | ganada |
-| 6 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.3215 | Pinnacle | 1% | 1.333 | -0.87% | ganada |
-| 2 | 2026-12-14 02:00 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 2 | 3.78 | Betsson | 0.141% | 3.354 | +12.71% | perdida |
-| 1 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.38 | Betano | 0.323% | 1.333 | +3.52% | ganada |
-| 11 | 2026-12-16 18:35 (Bogotá) | LIVERPOOL vs TOTTENHAM | 1 | 1.92 | Rushbet / BetPlay | 0.222% | 1.881 | +2.09% | ganada |
-| 7 | 2026-12-14 02:00 (Bogotá) | LEIPZIG vs DORTMUND | 1 | 2.24 | Pinnacle | 1% | 1.908 | +17.40% | ganada |
-| 4 | 2026-12-14 02:00 (Bogotá) | MANCHESTER CITY vs HULL CITY | X | 7.88 | Pinnacle | 1% | 8.236 | -4.33% | perdida |
-| 3 | 2026-12-14 02:00 (Bogotá) | FC BOURNEMOUTH vs COVENTRY | 1 | 1.3922 | Pinnacle | 1% | 1.46 | -4.63% | perdida |
-| 8 | 2026-12-14 04:49 (Bogotá) | MAINZ vs COLONIA | 1 | 2.01 | Pinnacle | 1% | 2.33 | -13.72% | perdida |
-| 5 | 2026-12-14 02:00 (Bogotá) | BRENTFORD vs NEWCASTLE | 1 | 1.9346 | Pinnacle | 1% | 2.068 | -6.46% | perdida |
-| 9 | 2026-12-14 22:13 (Bogotá) | BUCARAMANGA vs SANTA FE | 1 | 2.56 | Betsson | 0.504% | 2.447 | +4.61% | perdida |
+| # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 22 | 2026-12-20 10:56 (Bogotá) | UNION BERLIN vs HOFFENHEIM | 2 | 1.81 | Rushbet / BetPlay | 0.284% | 1.748 | +3.56% | ganada | — |
+| 10 | 2026-12-14 22:50 (Bogotá) | ARSENAL vs MANCHESTER UNITED | X | 5.71 | Pinnacle | 1% | 5.763 | -0.91% | perdida | — |
+| 21 | 2026-12-20 09:28 (Bogotá) | FRIBURGO vs STUTTGART | 2 | 3.5 | Rushbet / BetPlay / Stake | 0.122% | 3.466 | +0.97% | perdida | — |
+| 14 | 2026-12-18 11:38 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 1 | 2.18 | Rushbet / BetPlay | 0.102% | 2.472 | -11.80% | ganada | — |
+| 6 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.3215 | Pinnacle | 1% | 1.333 | -0.87% | ganada | — |
+| 2 | 2026-12-14 02:00 (Bogotá) | NOTTINGHAM FOREST vs EVERTON | 2 | 3.78 | Betsson | 0.141% | 3.354 | +12.71% | perdida | — |
+| 1 | 2026-12-14 02:00 (Bogotá) | BRIGHTON vs IPSWICH TOWN | 1 | 1.38 | Betano | 0.323% | 1.333 | +3.52% | ganada | [gráfica](graficas/sello_1.png) · [datos](datos/sello_1.csv) |
+| 11 | 2026-12-16 18:35 (Bogotá) | LIVERPOOL vs TOTTENHAM | 1 | 1.92 | Rushbet / BetPlay | 0.222% | 1.881 | +2.09% | ganada | [gráfica](graficas/sello_11.png) · [datos](datos/sello_11.csv) |
+| 7 | 2026-12-14 02:00 (Bogotá) | LEIPZIG vs DORTMUND | 1 | 2.24 | Pinnacle | 1% | 1.908 | +17.40% | ganada | [gráfica](graficas/sello_7.png) · [datos](datos/sello_7.csv) |
+| 4 | 2026-12-14 02:00 (Bogotá) | MANCHESTER CITY vs HULL CITY | X | 7.88 | Pinnacle | 1% | 8.236 | -4.33% | perdida | [gráfica](graficas/sello_4.png) · [datos](datos/sello_4.csv) |
+| 3 | 2026-12-14 02:00 (Bogotá) | FC BOURNEMOUTH vs COVENTRY | 1 | 1.3922 | Pinnacle | 1% | 1.46 | -4.63% | perdida | [gráfica](graficas/sello_3.png) · [datos](datos/sello_3.csv) |
+| 8 | 2026-12-14 04:49 (Bogotá) | MAINZ vs COLONIA | 1 | 2.01 | Pinnacle | 1% | 2.33 | -13.72% | perdida | [gráfica](graficas/sello_8.png) · [datos](datos/sello_8.csv) |
+| 5 | 2026-12-14 02:00 (Bogotá) | BRENTFORD vs NEWCASTLE | 1 | 1.9346 | Pinnacle | 1% | 2.068 | -6.46% | perdida | [gráfica](graficas/sello_5.png) · [datos](datos/sello_5.csv) |
+| 9 | 2026-12-14 22:13 (Bogotá) | BUCARAMANGA vs SANTA FE | 1 | 2.56 | Betsson | 0.504% | 2.447 | +4.61% | perdida | [gráfica](graficas/sello_9.png) · [datos](datos/sello_9.csv) |
