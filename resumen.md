@@ -1,6 +1,6 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-22 22:48 (Bogotá) · 16 señales selladas antes del pitazo · 14 reveladas
+Actualizado: 2026-12-25 10:04 (Bogotá) · 17 señales selladas antes del pitazo · 14 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
