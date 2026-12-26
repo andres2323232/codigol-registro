@@ -1,13 +1,13 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-26 13:01 (Bogotá) · 19 señales selladas antes del pitazo · 17 reveladas
+Actualizado: 2026-12-26 15:30 (Bogotá) · 19 señales selladas antes del pitazo · 18 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
 | Pista | Reveladas | CLV medio | CLV mediana | Le ganan al cierre | Rendimiento a stake del sistema | Rendimiento a stake fijo | Rendimiento a ¼ Kelly |
 |---|---|---|---|---|---|---|---|
 | Casas colombianas (señal del método) | 10 | -0.15% | +1.53% | 6/10 | -2.6% (10) | +16.9% (10) | — |
-| Pinnacle papel · consenso (modelo + analistas + IA) | 7 | -1.93% | -4.33% | 1/7 | -49.1% (7) | -49.1% (7) | — |
+| Pinnacle papel · consenso (modelo + analistas + IA) | 8 | -1.47% | -2.62% | 2/8 | +3.4% (8) | +3.4% (8) | — |
 
 CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin comisión). Es la medida estándar de si una apuesta tenía valor; el resultado de un partido es mucho más ruidoso.
 
@@ -15,6 +15,7 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 31 | 2026-12-25 10:04 (Bogotá) | HULL CITY vs LIVERPOOL | X | 4.71 | Pinnacle | 1% | 4.628 | +1.78% | ganada | — |
 | 33 | 2026-12-26 09:14 (Bogotá) | IPSWICH TOWN vs BRENTFORD | 2 | 1.75 | casa local (CO) | 0.193% | 1.761 | -0.60% | perdida | [gráfica](graficas/sello_33.png) · [datos](datos/sello_33.csv) |
 | 32 | 2026-12-26 03:40 (Bogotá) | EVERTON vs SUNDERLAND | 2 | 4.4 | casa local (CO) | 0.126% | 5.23 | -15.87% | ganada | [gráfica](graficas/sello_32.png) · [datos](datos/sello_32.csv) |
 | 23 | 2026-12-20 11:28 (Bogotá) | TOTTENHAM vs FC BOURNEMOUTH | 2 | 3.45 | Betsson | 0.203% | 3.474 | -0.69% | perdida | [gráfica](graficas/sello_23.png) · [datos](datos/sello_23.csv) |
