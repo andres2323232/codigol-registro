@@ -1,6 +1,6 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-26 13:00 (Bogotá) · 19 señales selladas antes del pitazo · 17 reveladas
+Actualizado: 2026-12-26 13:01 (Bogotá) · 19 señales selladas antes del pitazo · 17 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
@@ -15,9 +15,9 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 33 | 2026-12-26 09:14 (Bogotá) | IPSWICH TOWN vs BRENTFORD | 2 | 1.75 | casa local (CO) | 0.193% | 1.761 | -0.60% | perdida | — |
-| 32 | 2026-12-26 03:40 (Bogotá) | EVERTON vs SUNDERLAND | 2 | 4.4 | casa local (CO) | 0.126% | 5.23 | -15.87% | ganada | — |
-| 23 | 2026-12-20 11:28 (Bogotá) | TOTTENHAM vs FC BOURNEMOUTH | 2 | 3.45 | Betsson | 0.203% | 3.474 | -0.69% | perdida | — |
+| 33 | 2026-12-26 09:14 (Bogotá) | IPSWICH TOWN vs BRENTFORD | 2 | 1.75 | casa local (CO) | 0.193% | 1.761 | -0.60% | perdida | [gráfica](graficas/sello_33.png) · [datos](datos/sello_33.csv) |
+| 32 | 2026-12-26 03:40 (Bogotá) | EVERTON vs SUNDERLAND | 2 | 4.4 | casa local (CO) | 0.126% | 5.23 | -15.87% | ganada | [gráfica](graficas/sello_32.png) · [datos](datos/sello_32.csv) |
+| 23 | 2026-12-20 11:28 (Bogotá) | TOTTENHAM vs FC BOURNEMOUTH | 2 | 3.45 | Betsson | 0.203% | 3.474 | -0.69% | perdida | [gráfica](graficas/sello_23.png) · [datos](datos/sello_23.csv) |
 | 22 | 2026-12-20 10:56 (Bogotá) | UNION BERLIN vs HOFFENHEIM | 2 | 1.81 | Rushbet / BetPlay | 0.284% | 1.748 | +3.56% | ganada | [gráfica](graficas/sello_22.png) · [datos](datos/sello_22.csv) |
 | 10 | 2026-12-14 22:50 (Bogotá) | ARSENAL vs MANCHESTER UNITED | X | 5.71 | Pinnacle | 1% | 5.763 | -0.91% | perdida | [gráfica](graficas/sello_10.png) · [datos](datos/sello_10.csv) |
 | 21 | 2026-12-20 09:28 (Bogotá) | FRIBURGO vs STUTTGART | 2 | 3.5 | Rushbet / BetPlay / Stake | 0.122% | 3.466 | +0.97% | perdida | [gráfica](graficas/sello_21.png) · [datos](datos/sello_21.csv) |
