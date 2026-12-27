@@ -15,7 +15,7 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 40 | 2026-12-27 11:04 (Bogotá) | CRYSTAL PALACE vs ARSENAL | 2 | 1.42 | casa local (CO) | 0.06% | 1.471 | -3.46% | perdida | — |
+| 40 | 2026-12-27 11:04 (Bogotá) | CRYSTAL PALACE vs ARSENAL | 2 | 1.42 | casa local (CO) | 0.06% | 1.471 | -3.46% | perdida | [gráfica](graficas/sello_40.png) · [datos](datos/sello_40.csv) |
 | 13 | 2026-12-17 09:20 (Bogotá) | COVENTRY vs CHELSEA | X | 4.3 | Pinnacle | 1% | 4.47 | -3.80% | perdida | [gráfica](graficas/sello_13.png) · [datos](datos/sello_13.csv) |
 | 31 | 2026-12-25 10:04 (Bogotá) | HULL CITY vs LIVERPOOL | X | 4.71 | Pinnacle | 1% | 4.628 | +1.78% | ganada | [gráfica](graficas/sello_31.png) · [datos](datos/sello_31.csv) |
 | 33 | 2026-12-26 09:14 (Bogotá) | IPSWICH TOWN vs BRENTFORD | 2 | 1.75 | casa local (CO) | 0.193% | 1.761 | -0.60% | perdida | [gráfica](graficas/sello_33.png) · [datos](datos/sello_33.csv) |
