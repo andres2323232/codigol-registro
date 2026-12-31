@@ -1,13 +1,13 @@
 # Registro verificable de señales
 
-Actualizado: 2026-12-30 14:12 (Bogotá) · 24 señales selladas antes del pitazo · 20 reveladas
+Actualizado: 2026-12-31 00:45 (Bogotá) · 25 señales selladas antes del pitazo · 22 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
 | Pista | Reveladas | CLV medio | CLV mediana | Le ganan al cierre | Rendimiento a stake del sistema | Rendimiento a stake fijo | Rendimiento a ¼ Kelly |
 |---|---|---|---|---|---|---|---|
-| Casas colombianas (señal del método) | 11 | -0.45% | +0.97% | 6/11 | -5.1% (11) | +6.3% (11) | — |
-| Pinnacle papel · consenso (modelo + analistas + IA) | 9 | -1.73% | -3.80% | 2/9 | -8.1% (9) | -8.1% (9) | — |
+| Casas colombianas (señal del método) | 12 | -0.50% | +0.18% | 6/12 | -2.4% (12) | +15.3% (12) | — |
+| Pinnacle papel · consenso (modelo + analistas + IA) | 10 | -0.27% | -2.35% | 3/10 | -17.3% (10) | -17.3% (10) | — |
 
 CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin comisión). Es la medida estándar de si una apuesta tenía valor; el resultado de un partido es mucho más ruidoso.
 
@@ -15,6 +15,8 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 44 | 2026-12-30 14:12 (Bogotá) | CRYSTAL PALACE vs FC BOURNEMOUTH | 2 | 2.15 | casa local (CO) | 0.053% | 2.173 | -1.08% | ganada | — |
+| 43 | 2026-12-29 00:05 (Bogotá) | IPSWICH TOWN vs CHELSEA | X | 4.52 | Pinnacle | 1% | 4.004 | +12.89% | perdida | — |
 | 40 | 2026-12-27 11:04 (Bogotá) | CRYSTAL PALACE vs ARSENAL | 2 | 1.42 | casa local (CO) | 0.06% | 1.471 | -3.46% | perdida | [gráfica](graficas/sello_40.png) · [datos](datos/sello_40.csv) |
 | 13 | 2026-12-17 09:20 (Bogotá) | COVENTRY vs CHELSEA | X | 4.3 | Pinnacle | 1% | 4.47 | -3.80% | perdida | [gráfica](graficas/sello_13.png) · [datos](datos/sello_13.csv) |
 | 31 | 2026-12-25 10:04 (Bogotá) | HULL CITY vs LIVERPOOL | X | 4.71 | Pinnacle | 1% | 4.628 | +1.78% | ganada | [gráfica](graficas/sello_31.png) · [datos](datos/sello_31.csv) |
