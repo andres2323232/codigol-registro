@@ -1,13 +1,13 @@
 # Registro verificable de señales
 
-Actualizado: 2027-01-01 06:50 (Bogotá) · 27 señales selladas antes del pitazo · 22 reveladas
+Actualizado: 2027-01-02 13:07 (Bogotá) · 27 señales selladas antes del pitazo · 24 reveladas
 
 Cada señal se sella (huella SHA-256) **antes** del pitazo y se revela después. Compruébalo tú: `python verificar.py`.
 
 | Pista | Reveladas | CLV medio | CLV mediana | Le ganan al cierre | Rendimiento a stake del sistema | Rendimiento a stake fijo | Rendimiento a ¼ Kelly |
 |---|---|---|---|---|---|---|---|
 | Casas colombianas (señal del método) | 12 | -0.50% | +0.18% | 6/12 | -2.4% (12) | +15.3% (12) | — |
-| Pinnacle papel · consenso (modelo + analistas + IA) | 10 | -0.27% | -2.35% | 3/10 | -17.3% (10) | -17.3% (10) | — |
+| Pinnacle papel · consenso (modelo + analistas + IA) | 12 | -1.53% | -4.06% | 3/12 | -31.1% (12) | -31.1% (12) | — |
 
 CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin comisión). Es la medida estándar de si una apuesta tenía valor; el resultado de un partido es mucho más ruidoso.
 
@@ -15,6 +15,8 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 45 | 2026-12-31 00:45 (Bogotá) | LIVERPOOL vs COVENTRY | X | 6.99 | Pinnacle | 1% | 7.711 | -9.35% | perdida | — |
+| 38 | 2026-12-27 03:13 (Bogotá) | ARSENAL vs IPSWICH TOWN | X | 7.23 | Pinnacle | 1% | 7.717 | -6.30% | perdida | — |
 | 44 | 2026-12-30 14:12 (Bogotá) | CRYSTAL PALACE vs FC BOURNEMOUTH | 2 | 2.15 | casa local (CO) | 0.053% | 2.173 | -1.08% | ganada | [gráfica](graficas/sello_44.png) · [datos](datos/sello_44.csv) |
 | 43 | 2026-12-29 00:05 (Bogotá) | IPSWICH TOWN vs CHELSEA | X | 4.52 | Pinnacle | 1% | 4.004 | +12.89% | perdida | [gráfica](graficas/sello_43.png) · [datos](datos/sello_43.csv) |
 | 40 | 2026-12-27 11:04 (Bogotá) | CRYSTAL PALACE vs ARSENAL | 2 | 1.42 | casa local (CO) | 0.06% | 1.471 | -3.46% | perdida | [gráfica](graficas/sello_40.png) · [datos](datos/sello_40.csv) |
