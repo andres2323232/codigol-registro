@@ -15,8 +15,8 @@ CLV = cuota tomada × probabilidad justa de cierre de Pinnacle − 1 (cierre sin
 
 | # | Sellada | Partido | Apuesta | Cuota | Casa | % banca | Cierre justo | CLV | Resultado | Mercado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 45 | 2026-12-31 00:45 (Bogotá) | LIVERPOOL vs COVENTRY | X | 6.99 | Pinnacle | 1% | 7.711 | -9.35% | perdida | — |
-| 38 | 2026-12-27 03:13 (Bogotá) | ARSENAL vs IPSWICH TOWN | X | 7.23 | Pinnacle | 1% | 7.717 | -6.30% | perdida | — |
+| 45 | 2026-12-31 00:45 (Bogotá) | LIVERPOOL vs COVENTRY | X | 6.99 | Pinnacle | 1% | 7.711 | -9.35% | perdida | [gráfica](graficas/sello_45.png) · [datos](datos/sello_45.csv) |
+| 38 | 2026-12-27 03:13 (Bogotá) | ARSENAL vs IPSWICH TOWN | X | 7.23 | Pinnacle | 1% | 7.717 | -6.30% | perdida | [gráfica](graficas/sello_38.png) · [datos](datos/sello_38.csv) |
 | 44 | 2026-12-30 14:12 (Bogotá) | CRYSTAL PALACE vs FC BOURNEMOUTH | 2 | 2.15 | casa local (CO) | 0.053% | 2.173 | -1.08% | ganada | [gráfica](graficas/sello_44.png) · [datos](datos/sello_44.csv) |
 | 43 | 2026-12-29 00:05 (Bogotá) | IPSWICH TOWN vs CHELSEA | X | 4.52 | Pinnacle | 1% | 4.004 | +12.89% | perdida | [gráfica](graficas/sello_43.png) · [datos](datos/sello_43.csv) |
 | 40 | 2026-12-27 11:04 (Bogotá) | CRYSTAL PALACE vs ARSENAL | 2 | 1.42 | casa local (CO) | 0.06% | 1.471 | -3.46% | perdida | [gráfica](graficas/sello_40.png) · [datos](datos/sello_40.csv) |
